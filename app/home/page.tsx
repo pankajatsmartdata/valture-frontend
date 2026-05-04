@@ -34,9 +34,9 @@ export default function Home() {
             Intelligently identify PII, features, and target columns in seconds.
           </p>
           <div className="flex gap-4 justify-center pt-4">
-            <button className="px-8 py-3 bg-stone-900 text-[#FDFBF7] font-semibold rounded-full hover:bg-stone-800 transition-all hover:scale-105 active:scale-95 shadow-lg shadow-stone-900/20">
+            <Link href="/processing" className="px-8 py-3 bg-stone-900 text-[#FDFBF7] font-semibold rounded-full hover:bg-stone-800 transition-all hover:scale-105 active:scale-95 shadow-lg shadow-stone-900/20">
               Get Started
-            </button>
+            </Link>
             <button className="px-8 py-3 bg-white text-stone-800 font-semibold rounded-full border border-stone-200 hover:bg-stone-50 transition-all shadow-sm">
               View Documentation
             </button>
